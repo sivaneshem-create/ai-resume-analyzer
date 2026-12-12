@@ -1,0 +1,9 @@
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS missing_keywords TEXT;
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS strengths TEXT;
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS weaknesses TEXT;
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS projects_evaluation TEXT;
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS education_evaluation TEXT;
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS experience_evaluation TEXT;
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS score_breakdown_json TEXT;
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS ai_status VARCHAR(40);
+ALTER TABLE resume_analysis ADD COLUMN IF NOT EXISTS ai_note TEXT;

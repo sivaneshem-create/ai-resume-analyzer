@@ -1,0 +1,43 @@
+# Environment & secrets
+.env
+*.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+*.pem
+*.key
+*.p12
+*.jks
+
+# Uploaded resumes & sample documents
+uploads/
+*.pdf
+*.docx
+*.doc
+
+# Database files & local data
+pgdata/
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.bak
+
+# Dependencies & build outputs
+node_modules/
+dist/
+target/
+*.class
+*.war
+*.ear
+coverage/
+
+# Maven & IDE files
+.mvn/timing.properties
+.idea/
+*.iml
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
